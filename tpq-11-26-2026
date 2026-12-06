@@ -1,0 +1,7 @@
+1) What is a real world scenario where you might want to track the amount of times something has been copied?
+> Probably an entity from a game. If a necromancer wants to spawn a couple of mobs, it would be best to keep track of some copies.
+2) Does this class need to follow the rule of three?
+Yes it does follow the rule of the three.
+3) Imagine we wanted to prevent copying person with a clone depth past some threshold. 
+How could we prevent the copy constructor from working when it receives an invalid argument?
+We could use a throw to handle an exception or if statements for one not to work if condition is met.
